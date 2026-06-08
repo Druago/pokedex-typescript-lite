@@ -2,10 +2,10 @@
   "name": "pokedex-typescript-lite",
   "version": "1.0.0",
   "description": "",
-"type": "module",
-"scripts": {
-  "dev": "tsx src/main.ts",
-  "build": "tsc"
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc"
   },
   "keywords": [],
   "author": "",
