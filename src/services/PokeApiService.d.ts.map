@@ -1,1 +1,1 @@
-{"version":3,"file":"PokeApiService.d.ts","sourceRoot":"","sources":["PokeApiService.ts"],"names":[],"mappings":""}
+{"version":3,"file":"PokeApiService.d.ts","sourceRoot":"","sources":["PokeApiService.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAEV,aAAa,EACd,MAAM,sBAAsB,CAAC;AAE9B,qBAAa,cAAc;IACnB,aAAa,CACjB,QAAQ,EAAE,MAAM,GACf,OAAO,CAAC,aAAa,GAAG,IAAI,CAAC;CAsCjC"}
